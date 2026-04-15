@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SmtpDaneAgent.Abstractions/SmtpDaneAgent.Abstractions.csproj" />
+    <Project Path="src/SmtpDaneAgent.App/SmtpDaneAgent.App.csproj" />
+    <Project Path="src/SmtpDaneAgent.Core/SmtpDaneAgent.Core.csproj" />
+    <Project Path="src/SmtpDaneAgent.Infrastructure/SmtpDaneAgent.Infrastructure.csproj" />
+    <Project Path="src/SmtpDaneAgent.Security/SmtpDaneAgent.Security.csproj" />
+  </Folder>
+</Solution>
